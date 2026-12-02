@@ -1,28 +1,42 @@
-### 👋 Hi, I'm **Rajesh Valluru**
+# Hi, I'm Raj Valluru
 
-🚀 **Principal SDET | QA Automation Leader | GenAI Enthusiast**
+**Principal SDET & Automation Architect** | 13+ years designing test automation for regulated banking and card-payment platforms.
 
-With **14+ years of experience in Quality Engineering**, I specialize in designing scalable **test automation frameworks**, validating **data and APIs**, and leading **performance testing** initiatives across diverse tech stacks.
+I build automation frameworks that stay maintainable at scale: clean architecture, reliable CI, and quality metrics that engineering leaders can act on.
 
-I’m passionate about integrating **AI and automation** to build smarter testing ecosystems — from **Playwright and Pytest** automation suites to **LLM-based test generation** and **GraphQL API testing**.
+## What I do
 
-💡 **Core Expertise:**
+- **Framework architecture** in Playwright (TypeScript) and Selenium (Java): page objects, fixtures, data layers, parallel execution
+- **Hybrid API + UI testing** with REST Assured, Cucumber BDD and TestNG
+- **CI/CD quality gates** with GitHub Actions, Jenkins, Azure DevOps and Docker
+- **Performance testing** with k6, JMeter and LoadRunner
+- **QA leadership**: automation strategy, quality scorecards, mentoring and coaching
 
-* 🧪 Automation: Playwright, Selenium, Postman, Pytest, RestAssured
-* ⚙️ CI/CD & Cloud: Jenkins, Docker, Kubernetes, GitHub Actions
-* 🔍 Data Validation: Snowflake, SQL, BigQuery
-* 🤖 GenAI Testing: OpenAI, LangChain, CrewAI, LLM API evaluation
-* 🧭 Leadership: QA strategy, mentoring, and framework architecture
+## Featured project
 
-🛠️ Currently building **AI-driven Test Automation frameworks** that blend **Generative AI** with **traditional QA** to redefine software quality practices.
+### [playwright-framework-auditor](https://github.com/rajvalluru85/playwright-framework-auditor)
+A local-first CLI that scores a Playwright suite against production-grade guardrails: type safety, locator strategy, architecture, resilience and CI/reporting.
 
-📚 I share projects, frameworks, and insights to help the testing community embrace the **next wave of intelligent QA**.
+```bash
+npx playwright-framework-auditor ./path/to/your/repo
+```
 
----
+## Tech stack
 
-### 🌐 Let’s Connect
+| Area | Tools |
+|---|---|
+| UI automation | Playwright, Selenium WebDriver, Cypress |
+| Languages | Java, TypeScript, JavaScript |
+| Frameworks | TestNG, Cucumber BDD, NUnit, REST Assured |
+| CI/CD | GitHub Actions, Jenkins, Azure DevOps, Docker |
+| Performance | k6, JMeter, LoadRunner, Gatling |
 
-* 🔗 [LinkedIn](#) *(add your link)*
-* 🌍 [Portfolio / Blog](#) *(if available)*
-* ✉️ Open to collaboration on AI + Automation Testing projects
+## Building now
 
+- An enterprise-grade Playwright (TypeScript) reference framework
+- An enterprise-grade Selenium 4 (Java) reference framework
+- A quality scorecard template for engineering leaders
+
+## Connect
+
+I also coach QA engineers moving into automation architecture and leadership roles.
