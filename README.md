@@ -1,6 +1,6 @@
 # Hi, I'm Raj Valluru
 
-**Principal SDET & Automation Architect** | 13+ years designing test automation for regulated banking and card-payment platforms.
+**Principal SDET & Automation Architect** | 14+ years designing test automation for regulated banking and card-payment platforms.
 
 I build automation frameworks that stay maintainable at scale: clean architecture, reliable CI, and quality metrics that engineering leaders can act on.
 
